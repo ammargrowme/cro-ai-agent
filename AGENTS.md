@@ -17,7 +17,7 @@ gemini_key_resource: "projects/869955258560/locations/global/keys/4542a38d-e166-
 cf_access_app_id: "fedd9c2b-9fcb-4977-8fc1-bab4a78f7a83"
 cf_access_idp_id: "1b2d95fe-ac3a-405f-b9c4-7a5dd74b4a91"  # Google (CRO AI Agent), dedicated since v1.9.2
 cf_access_account_id: "d47686239be0b47a3cbf227c7a86d250"
-updated: 2026-10-14
+updated: 2026-12-07
 ---
 
 # AGENTS.md — GROWAGENT CRO AI Agent
@@ -26,7 +26,7 @@ updated: 2026-10-14
 
 ## Quick Status
 
-- **Version**: 1.9.2 (May 20, 2026)
+- **Version**: 1.9.2 (May 20, 2026), live. 1.9.3 (tab icon only) is an open pull request, not deployed
 - **Live URL**: https://cro.growmeapps.io (use this — `cro-ai-agent.vercel.app` is a known-dead alias)
 - **Repo**: https://github.com/ammargrowme/cro-ai-agent
 - **Deployment**: Auto-deploys to Vercel on every push to `main`
@@ -141,7 +141,8 @@ Full per-file doc-update checklist: docs/HISTORY.md
 
 | Field | Value |
 |-------|-------|
-| **Last session date** | 2026-05-20 |
+| **Last session date** | 2026-05-20 (2026-12-07: tab icon only, next row) |
+| **2026-12-07** | v1.9.3, the approved tab icon (four files in `public/`, linked in `index.html`; stock `vite.svg` removed), is a pull request from `favicon-cro`. Still CLOSED, nothing deployed: merging deploys, Ammar's call (CHANGELOG) |
 | **Task status** | **CLOSED** — Asana task `1214758226073235` marked completed 2026-05-20 (completed_at 2026-05-21T01:31:42Z). All open subtasks deleted; their full context preserved verbatim in the canonical comment `1214758294364623`. Future work spins up a fresh task referencing this gid. |
 | **What was done** | **v1.9.1 + v1.9.2 + full security audit pass**. (1) Gemini key migrated to dedicated `growme-cro` GCP project (#869955258560); old `growme-internal-ai` deleted entirely. (2) Cloudflare Access OAuth decoupled — dedicated CRO OAuth client (`869955258560-…`) + dedicated CF IdP (`1b2d95fe-…`); Dev Hub untouched. (3) Security audit: 19 strong-pass checks, 3 medium SSRF findings (insider-threat scope only — behind CF Access), 1 low message-leak in discover.js, 1 info doc-drift. No production-impacting exploits. Findings captured in canonical for follow-up. |
 | **Next session** | Task is closed — no automatic continuation. When Ammar starts a new session, options are recorded verbatim in the canonical comment under "DEFERRED ITEMS" and "SECURITY AUDIT FINDINGS — DEFERRED": (A) JS-rendered SPA support / Phase 2 deep-audit mode, (B) Component extraction (split App.jsx), (C) Checklist drill-down per-item pass/fail, (D) Unlimited / deep audit mode (still awaiting Abas Slack decision), plus security findings 1-4. Pick one (or new direction), create a fresh Asana task that references predecessor `1214758226073235`, add the new task to `1210575380350972` *AI R&D umbrella*. |
