@@ -2,11 +2,11 @@
 
 ## Session History
 
-### v1.9.3 (Dec 7, 2026) — Tab icon: the approved CRO favicon (pull request, not deployed)
+### v1.9.3 (Dec 7, 2026) — Tab icon: the approved CRO favicon (pull request #1, merged and deployed Dec 7)
 - Ammar approved a tab icon per GrowME app on 2026-12-07 (`_shared/templates/favicons/`, key `cro`). The app still linked Vite's stock `/vite.svg`.
 - `index.html` now links `/favicon.svg`, `/favicon-32.png` and `/apple-touch-icon.png`; the four icon files (with `favicon.ico`) are in `public/`; `public/vite.svg` removed.
 - **No code change** in `src/` or `api/`. `npx vite build` passes; the built preview serves the four files with 200 and the head carries the links.
-- Built in a worktree on the branch `favicon-cro` and opened as a pull request. The project is closed and a push to `main` deploys, so it was not merged: Ammar's call.
+- Built in a worktree on the branch `favicon-cro` and opened as pull request #1; merged on Ammar's "Yes, merge them" 2026-12-07 19:24 CST (`e062b81`); Vercel reported success for that commit.
 
 ### v1.9.2 (May 20, 2026) — Cloudflare Access OAuth decoupling: dedicated CRO IdP
 - Finishes the OAuth-side of the consumer-isolation work. Before today, CRO's Cloudflare Access gate borrowed the **Dev Hub's** Google IdP (`e74686ab-…`, backed by OAuth client in GCP `growme-dev-hub`). That was incidental, not by design — should never have shared. Today CRO got its own dedicated IdP and OAuth client in its own project.
