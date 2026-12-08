@@ -2,6 +2,30 @@
 
 All notable changes to the GROWAGENT project will be documented in this file.
 
+## [1.9.3] - 2026-12-07 — Tab icon: the approved CRO favicon replaces the stock Vite logo
+
+Ammar approved a distinctive tab icon per GrowME app on 2026-12-07 (`_shared/templates/favicons/` on the
+drive, key `cro`: a flat teal half-disc and arc, `#0F766E`). This app still showed Vite's default logo.
+Prepared on the branch `favicon-cro` as a pull request: the project is closed, and a push to `main`
+deploys, so merging is Ammar's call.
+
+### Changed
+
+- `index.html`: the icon link points at `/favicon.svg` (was the stock `/vite.svg`), with a 32 px PNG
+  link and an Apple touch icon link beside it.
+
+### Added
+
+- `public/favicon.svg`, `public/favicon-32.png`, `public/apple-touch-icon.png` (180 px, white tile),
+  `public/favicon.ico` (16, 32, 48; browsers ask for it without a link).
+
+### Removed
+
+- `public/vite.svg` (the framework default; nothing else referenced it).
+
+No change to `src/`, `api/`, dependencies or `vercel.json`. `npx vite build` passes; on the built
+preview the head carries the three links and the four files answer 200.
+
 ## [docs] - 2026-10-14 — AGENTS.md trimmed under the 15 KB cap (no code change)
 
 `_shared/scripts/validate-map.mjs` flagged AGENTS.md at 18 KB. Moved verbatim, nothing dropped:

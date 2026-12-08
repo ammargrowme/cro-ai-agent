@@ -4,6 +4,22 @@ This document provides session-by-session recaps of what was built, why, and wha
 
 ---
 
+## Session 16: v1.9.3 — Tab icon — Dec 7, 2026
+
+**Goal**: give the app the tab icon Ammar approved for it (one distinctive icon per GrowME app), in place of Vite's stock logo.
+
+### What Was Done
+
+1. `public/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` and `favicon.ico` added from the approved set (`_shared/templates/favicons/`, key `cro`).
+2. `index.html` links the SVG, the 32 px PNG and the Apple touch icon; the `/vite.svg` link and `public/vite.svg` are gone.
+3. `npx vite build` passes; the built preview serves the four files and the head carries the links.
+
+### State
+
+On the branch `favicon-cro` as a pull request. Not merged and not deployed: the project is closed and a push to `main` goes live, so the merge is Ammar's decision. No change to `src/`, `api/` or dependencies.
+
+---
+
 ## Session 15: v1.9.2 — Cloudflare Access OAuth decoupling — May 20, 2026
 
 **Goal**: Finish the consumer-isolation work on the OAuth side. CRO's
