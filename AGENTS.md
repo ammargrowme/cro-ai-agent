@@ -4,7 +4,7 @@ title: "CRO AI Agent"
 stack: "React/Vite/Gemini"
 status: closed
 description: "CRO optimization agent (React/Vite + Gemini) — live at cro.growmeapps.io. Closed at v1.9.2."
-version: "v1.9.2"
+version: "v1.9.3"
 asana_gid: "1214758226073235"  # CLOSED 2026-05-20. Future work spins a fresh task; see canonical comment for context.
 asana_canonical_comment_gid: "1214758294364623"
 asana_url: "https://app.asana.com/1/93326763080426/project/979744792423226/task/1214758226073235"
@@ -26,7 +26,7 @@ updated: 2026-12-07
 
 ## Quick Status
 
-- **Version**: 1.9.2 (May 20, 2026), live. 1.9.3 (tab icon only) is an open pull request, not deployed
+- **Version**: 1.9.3 (Dec 7, 2026: tab icon only), live since pull request #1 was merged 12-07 19:24 CST
 - **Live URL**: https://cro.growmeapps.io (use this — `cro-ai-agent.vercel.app` is a known-dead alias)
 - **Repo**: https://github.com/ammargrowme/cro-ai-agent
 - **Deployment**: Auto-deploys to Vercel on every push to `main`
@@ -142,7 +142,7 @@ Full per-file doc-update checklist: docs/HISTORY.md
 | Field | Value |
 |-------|-------|
 | **Last session date** | 2026-05-20 (2026-12-07: tab icon only, next row) |
-| **2026-12-07** | v1.9.3, the approved tab icon (four files in `public/`, linked in `index.html`; stock `vite.svg` removed), is a pull request from `favicon-cro`. Still CLOSED, nothing deployed: merging deploys, Ammar's call (CHANGELOG) |
+| **2026-12-07** | v1.9.3, the approved tab icon (four files in `public/`, linked in `index.html`; stock `vite.svg` removed), went in as pull request #1, merged on Ammar's "Yes, merge them" 19:24 CST (`e062b81`, Vercel success). Project still CLOSED (CHANGELOG) |
 | **Task status** | **CLOSED** — Asana task `1214758226073235` marked completed 2026-05-20 (completed_at 2026-05-21T01:31:42Z). All open subtasks deleted; their full context preserved verbatim in the canonical comment `1214758294364623`. Future work spins up a fresh task referencing this gid. |
 | **What was done** | **v1.9.1 + v1.9.2 + full security audit pass**. (1) Gemini key migrated to dedicated `growme-cro` GCP project (#869955258560); old `growme-internal-ai` deleted entirely. (2) Cloudflare Access OAuth decoupled — dedicated CRO OAuth client (`869955258560-…`) + dedicated CF IdP (`1b2d95fe-…`); Dev Hub untouched. (3) Security audit: 19 strong-pass checks, 3 medium SSRF findings (insider-threat scope only — behind CF Access), 1 low message-leak in discover.js, 1 info doc-drift. No production-impacting exploits. Findings captured in canonical for follow-up. |
 | **Next session** | Task is closed — no automatic continuation. When Ammar starts a new session, options are recorded verbatim in the canonical comment under "DEFERRED ITEMS" and "SECURITY AUDIT FINDINGS — DEFERRED": (A) JS-rendered SPA support / Phase 2 deep-audit mode, (B) Component extraction (split App.jsx), (C) Checklist drill-down per-item pass/fail, (D) Unlimited / deep audit mode (still awaiting Abas Slack decision), plus security findings 1-4. Pick one (or new direction), create a fresh Asana task that references predecessor `1214758226073235`, add the new task to `1210575380350972` *AI R&D umbrella*. |

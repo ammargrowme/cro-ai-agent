@@ -16,7 +16,7 @@ This document provides session-by-session recaps of what was built, why, and wha
 
 ### State
 
-On the branch `favicon-cro` as a pull request. Not merged and not deployed: the project is closed and a push to `main` goes live, so the merge is Ammar's decision. No change to `src/`, `api/` or dependencies.
+Built on the branch `favicon-cro` as pull request #1, merged on Ammar's "Yes, merge them" 2026-12-07 19:24 CST (`e062b81`); Vercel reported success for that commit. No change to `src/`, `api/` or dependencies.
 
 ---
 

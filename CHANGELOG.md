@@ -6,8 +6,8 @@ All notable changes to the GROWAGENT project will be documented in this file.
 
 Ammar approved a distinctive tab icon per GrowME app on 2026-12-07 (`_shared/templates/favicons/` on the
 drive, key `cro`: a flat teal half-disc and arc, `#0F766E`). This app still showed Vite's default logo.
-Prepared on the branch `favicon-cro` as a pull request: the project is closed, and a push to `main`
-deploys, so merging is Ammar's call.
+Prepared on the branch `favicon-cro` as pull request #1 (the project is closed, and a push to `main`
+deploys), merged on Ammar's "Yes, merge them" 2026-12-07 19:24 CST (`e062b81`); Vercel reported success for that commit.
 
 ### Changed
 
